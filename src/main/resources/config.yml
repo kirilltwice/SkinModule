@@ -11,6 +11,6 @@ messages:
     - "<gold>/skin <green>reset <reset>- <gold>Reset your skin"
   working: "<red>We already working to get your skin. Please wait"
   fetching: "<green>Fetching new skin. Please wait"
-cooldown-seconds: 60
+cooldown-seconds: 15
 use-permission: false
 default-skins: []
