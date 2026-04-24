@@ -1,0 +1,16 @@
+messages:
+  no-permission: "<red>You don't have the permission to set skin"
+  skin-not-found: "<red>No skin with provided name was found."
+  cooldown: "<red>Wait <cooldown> sec before the next skin request."
+  skin-update-error: "<red>Can't update your skin."
+  skin-changed: "<green>You received your new skin! Please rejoin to server to see your new skin"
+  help:
+    - "<white>--------------- <green>SkinModule <white>---------------"
+    - "<gold>/skin <green><name> <reset>- <gold>Set skin"
+    - "<gold>/skin <green>update <reset>- <gold>Update your skin"
+    - "<gold>/skin <green>reset <reset>- <gold>Reset your skin"
+  working: "<red>We already working to get your skin. Please wait"
+  fetching: "<green>Fetching new skin. Please wait"
+cooldown-seconds: 60
+use-permission: false
+default-skins: []
